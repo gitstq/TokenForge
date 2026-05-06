@@ -1,0 +1,33 @@
+# TokenForge Default Rules
+# tokenforge自定义规则配置文件
+
+# 压缩策略覆盖
+strategy: balanced
+
+# 需要保留的内容模式
+preserve:
+  - "https?://[^\s]+"
+  - "[A-Z_]+="
+  - "def\\s+\\w+"
+  - "class\\s+\\w+"
+
+# 内容类型特定规则
+content_rules:
+  log:
+    remove_timestamps: true
+    remove_log_levels: true
+    max_lines: 500
+  code:
+    preserve_function_signatures: true
+    preserve_class_definitions: true
+    remove_docstrings: false
+  documentation:
+    preserve_headers: true
+    preserve_links: true
+    max_sections: 20
+
+# Token限制
+limits:
+  max_tokens: 100000
+  warn_threshold: 80000
+  critical_threshold: 95000

@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "tokenforge"
+version = "1.0.0"
+description = "⚡ Lightweight LLM Token Intelligent Optimization Engine CLI - Zero dependencies, multi-strategy compression, multi-model cost estimation"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.8"
+keywords = ["llm", "token", "optimization", "compression", "cli", "ai", "cost", "gpt", "claude", "gemini"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: Utilities",
+    "Typing :: Typed",
+]
+
+[project.scripts]
+tokenforge = "tokenforge.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.urls]
+Homepage = "https://github.com/gitstq/TokenForge"
+Repository = "https://github.com/gitstq/TokenForge"
+Issues = "https://github.com/gitstq/TokenForge/issues"
